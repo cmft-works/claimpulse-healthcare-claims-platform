@@ -1,0 +1,10 @@
+column,check,status,failures
+claim_id,not_null,PASS,0
+claim_id,unique,PASS,0
+member_id,not_null,PASS,0
+provider_id,not_null,PASS,0
+claim_status,not_null,PASS,0
+claim_status,accepted_values,PASS,0
+claim_amount,not_null,PASS,0
+claim_amount,min_value,PASS,0
+claim_amount,max_value,PASS,0

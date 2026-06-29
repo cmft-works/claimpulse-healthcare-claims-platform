@@ -1,0 +1,17 @@
+dataset: claims
+primary_key: claim_id
+columns:
+  claim_id:
+    nullable: false
+    unique: true
+  member_id:
+    nullable: false
+  provider_id:
+    nullable: false
+  claim_status:
+    nullable: false
+    accepted_values: ["PAID", "DENIED", "PENDED"]
+  claim_amount:
+    nullable: false
+    min: 0
+    max: 250000
